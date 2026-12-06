@@ -27,69 +27,119 @@
 <div class="wrap">
 <header>
   <h1>سياسة الخصوصية — سِتر (Setr)</h1>
-  <div class="meta">آخر تحديث: ٥ ديسمبر ٢٠٢٦ · المطوّر: Ahmed Adel · <a href="mailto:a.3adel883@gmail.com">a.3adel883@gmail.com</a></div>
+  <div class="meta">آخر تحديث: ٦ ديسمبر ٢٠٢٦ · المطوّر: Ahmed Adel · <a href="mailto:a.3adel883@gmail.com">a.3adel883@gmail.com</a></div>
 </header>
 
 <div class="box">
 <h2>مين إحنا</h2>
-<p>تطبيق سِتر (Setr) من تطوير Ahmed Adel. للتواصل بخصوص الخصوصية: <a href="mailto:a.3adel883@gmail.com">a.3adel883@gmail.com</a>.</p>
+<p>سِتر (Setr) تطبيق ويب من تطوير Ahmed Adel، بيتفتح من المتصفح وممكن يتثبّت على الشاشة الرئيسية. للتواصل بخصوص الخصوصية: <a href="mailto:a.3adel883@gmail.com">a.3adel883@gmail.com</a>.</p>
 
 <h2>١. مفيش حساب ومفيش تسجيل</h2>
-<p>التطبيق مش بيطلب اسمك ولا إيميلك ولا رقم تليفونك، ومفيش فيه تسجيل دخول.</p>
+<p>سِتر مش بيطلب اسمك ولا إيميلك ولا رقم تليفونك، ومفيش فيه تسجيل دخول ولا حساب.</p>
 
-<h2>٢. بياناتك على موبايلك</h2>
-<p>كل اللي بتكتبه أو بتسجله جوه التطبيق بيتخزن على جهازك أنت. إحنا مش بنشوفه ومش بنرفعه، ومفيش نسخة على أي سيرفر (غير الأسئلة اللي بتبعتها بنفسك في صندوق السؤال، شوف البند ٣).</p>
+<h2>٢. اللي بيفضل على جهازك</h2>
+<p>المحفوظات (الكروت اللي بتعلّم عليها ★)، واللغة اللي اخترتها، وتأكيد إنك ١٨ سنة أو أكبر، ورمز عشوائي بيتولّد على جهازك — كل ده بيتخزن في متصفح جهازك بس. إحنا مش بنشوفه ومش بنرفعه، ومفيش نسخة منه على أي سيرفر.</p>
+<p>الاستثناء الوحيد هو الأسئلة اللي بتبعتها بنفسك من صندوق الأسئلة. دي مش بتتخزن على جهازك: بتتبعت للسيرفر وبتتحفظ هناك لحد ما تمسحها (البند ٣ و٤ و٧).</p>
 
-<h2>٣. الصلاحيات والإنترنت</h2>
+<h2>٣. صندوق الأسئلة: إيه اللي بيتبعت وفين بيروح</h2>
 <ol>
-  <li>التطبيق مش بيطلب صلاحيات على الموبايل.</li>
-  <li>الإنترنت: مستخدم في صندوق السؤال المجهول بس. لو كتبت سؤال، نص السؤال بيتبعت لخدمة استضافة (Supabase) عشان يظهر لصاحب التطبيق ويترد عليه. السؤال مجهول: مفيش اسم ولا رقم ولا إيميل. تقدر تستخدم التطبيق كله من غير ما تسأل.</li>
-  <li>التطبيق بيخزّن معرّف عشوائي (توكن) على جهازك بيربط الأسئلة اللي بتبعتها بالجهاز ده. المعرّف مش مرتبط باسمك ولا برقمك ولا بإيميلك، وبيتبعت مع السؤال لـSupabase عشان التطبيق يشتغل.</li>
+  <li>لو كتبت سؤال ودوست «ابعت السؤال»، اللي بيتبعت هو: نص السؤال (١٢٠٠ حرف كحد أقصى)، والموضوع لو اخترت واحد من القائمة، ولغة التطبيق (عربي أو إنجليزي)، والرمز العشوائي بتاع الجهاز.</li>
+  <li>مفيش أي حاجة تانية بتتبعت: مفيش اسم، مفيش إيميل، مفيش رقم تليفون، مفيش موقع، مفيش جهات اتصال، ومفيش معرّف إعلانات.</li>
+  <li>السؤال بيروح لقاعدة بيانات مستضافة عند Supabase، وده مزوّد خدمة بيشغّل قاعدة البيانات لصاحب التطبيق. الاتصال مشفّر (HTTPS).</li>
+  <li>الرمز العشوائي مش بيتحفظ زي ما هو: السيرفر بيحفظ بصمة مشفّرة منه (SHA-256) بس. البصمة دي هي اللي بتربط أسئلتك ببعضها عشان تلاقي أجوبتك على نفس الجهاز، ومش ممكن منها ترجع للرمز نفسه.</li>
+  <li>وقت الإرسال بيتحفظ مع السؤال (تاريخ ووقت)، عشان يبان السؤال الجديد من القديم.</li>
+  <li>مفيش تحليل ولا تتبع على الأسئلة، ومفيش بيعها ولا مشاركتها مع أي حد لأغراض تجارية.</li>
 </ol>
-<h2>ملاحظة</h2><p>المحتوى لسن ١٨ سنة وأكبر، وفيه شاشة تأكيد قبل الدخول. التطبيق مش بديل عن استشارة طبيب.</p>
-<h2>٤. مفيش إعلانات ولا تتبع</h2>
+
+<h2>٤. مين بيقرا سؤالك وقد إيه بيتحفظ</h2>
+<ol>
+  <li>اللي بيقرا السؤال هو صاحب التطبيق بس، من أداة إدارية شغالة على جهازه بمفتاح سري. المفتاح اللي جوّه التطبيق مقفول: مش بيقدر يقرا جدول الأسئلة، فمستخدم تاني مش بيشوف سؤالك.</li>
+  <li>مفيش مسح تلقائي دلوقتي: السؤال بيفضل محفوظ لحد ما تمسحه بنفسك أو تطلب مسحه (البند ٧).</li>
+  <li>لو دوست «بلّغ» على جواب منشور، بيتبعت معرّف السؤال وبصمة الرمز بتاع جهازك، وده بيتحفظ كبلاغ عشان يتراجع.</li>
+</ol>
+
+<h2>٥. الأجوبة المنشورة</h2>
+<p>صاحب التطبيق ممكن ينشر سؤال بعد ما يجاوب عليه في قسم «أسئلة وأجوبة». لما ده يحصل، نص السؤال والجواب بيبقوا ظاهرين لأي حد بيستخدم التطبيق، من غير أي بيانات تعرّف عنك. أي سؤال مش منشور مبيظهرش لحد غير صاحب التطبيق.</p>
+
+<h2>٦. مفيش إعلانات ولا تتبع</h2>
 <p>مفيش إعلانات، ومفيش بيع بيانات، ومفيش أدوات تحليل أو تتبع، ومفيش مشاركة بيانات مع أي طرف تالت لأغراض تجارية.</p>
 
-<h2>٥. مسح بياناتك</h2>
-<p>تقدر تمسح كل حاجة في أي وقت: امسح بيانات التطبيق من إعدادات الموبايل، أو امسح التطبيق نفسه. ده بيمسح كل حاجة نهائياً ومش ممكن نرجعها.</p><p><b>حذف سؤالك:</b> لو عايز نحذف سؤالك، ابعت من الإيميل اللي بعتّ منه أو من أي إيميل لـ a.3adel883@gmail.com وبنحذفه.</p>
+<h2>٧. تمسح إيه وإزاي</h2>
+<ol>
+  <li><b>على جهازك:</b> لو مسحت بيانات الموقع من إعدادات المتصفح، أو شلت التطبيق من الشاشة الرئيسية، المحفوظات واللغة والرمز العشوائي بيتمسحوا من جهازك نهائياً ومش ممكن نرجّعهم.</li>
+  <li><b>مهم:</b> مسح بيانات المتصفح أو شيل التطبيق <b>مش</b> بيمسح الأسئلة اللي بعتّها، لأنها محفوظة على السيرفر مش على جهازك.</li>
+  <li><b>امسح سؤالك من التطبيق:</b> افتح «أجوبتي» ودوس «امسح سؤالي». السؤال بيتشال من قائمتك ومن التطبيق على طول، ومبيظهرش تاني ولا بيظهر في الأسئلة المنشورة.</li>
+  <li><b>مسح نهائي من السيرفر:</b> لو عايز السؤال يتمسح خالص من قاعدة البيانات، ابعت إيميل لـ <a href="mailto:a.3adel883@gmail.com">a.3adel883@gmail.com</a> واكتب فيه نص السؤال تقريبًا أو الوقت اللي بعتّه فيه، وبيتمسح.</li>
+</ol>
 
-<h2>٦. الأطفال</h2>
+<h2>الاستضافة</h2>
+<p>الصفحة دي والتطبيق مستضافين على GitHub Pages، وقاعدة الأسئلة على Supabase. الاتنين مزوّدين خدمة بيشغّلوا الخدمة نيابة عن صاحب التطبيق، وزيهم زي أي استضافة بيشوفوا الطلبات الفنية اللي بتوصلهم (زي عنوان IP ووقت الطلب) في سجلاتهم، وده بيخضع لسياساتهم هم. التطبيق نفسه مش بيجمع عنوان IP ولا بيبعته لحد.</p>
+
+<h2>ملاحظة</h2>
+<p>المحتوى لسن ١٨ سنة وأكبر، وفيه شاشة تأكيد قبل الدخول. التطبيق مش بديل عن استشارة طبيب. التطبيق شغال من غير نت بعد أول فتح، ما عدا صندوق الأسئلة والأجوبة (محتاج نت).</p>
+
+<h2>٨. الأطفال</h2>
 <p>التطبيق مش موجّه للأطفال. محتواه لسن ١٨ سنة وأكبر.</p>
 
-<h2>٧. تغييرات على السياسة</h2>
+<h2>٩. تغييرات على السياسة</h2>
 <p>لو السياسة اتغيرت، هنحدّث التاريخ اللي فوق في نفس الصفحة.</p>
 </div>
 
 <div class="en" dir="ltr">
 <h1 style="font-size:19px">Privacy Policy — Setr</h1>
-<div class="meta">Last updated: 5 December 2026 · Developer: Ahmed Adel · <a href="mailto:a.3adel883@gmail.com">a.3adel883@gmail.com</a></div>
+<div class="meta">Last updated: 6 December 2026 · Developer: Ahmed Adel · <a href="mailto:a.3adel883@gmail.com">a.3adel883@gmail.com</a></div>
 
 <h2>Who we are</h2>
-<p>Setr is built by Ahmed Adel. Privacy contact: <a href="mailto:a.3adel883@gmail.com">a.3adel883@gmail.com</a>.</p>
+<p>Setr is a web app built by Ahmed Adel. It runs in the browser and can be installed to the home screen. Privacy contact: <a href="mailto:a.3adel883@gmail.com">a.3adel883@gmail.com</a>.</p>
 
 <h2>1. No account, no sign-up</h2>
-<p>The app never asks for your name, email or phone number, and there is no login.</p>
+<p>The app never asks for your name, email or phone number, and there is no login or account.</p>
 
-<h2>2. Your data stays on your phone</h2>
-<p>Everything you enter or save in the app is stored on your own device. We do not see it and do not upload it; there is no server copy (except questions you choose to send through the question box, see section 3).</p>
+<h2>2. What stays on your device</h2>
+<p>Your saved cards (the ones you mark with ★), your language choice, your 18+ confirmation, and a random token generated on your device are stored in your own browser only. We do not see them, do not upload them, and there is no server copy.</p>
+<p>The one exception is a question you choose to send through the question box. It is not stored on your device: it is sent to the server and kept there until you delete it (sections 3, 4 and 7).</p>
 
-<h2>3. Permissions and internet</h2>
+<h2>3. The question box: what is sent and where it goes</h2>
 <ol>
-  <li>The app requests no device permissions.</li>
-  <li>Internet: used only by the anonymous question box. If you write a question, its text is sent to a hosting service (Supabase) so the developer can see and answer it. Questions are anonymous: no name, phone number or email. You can use the whole app without asking anything.</li>
-  <li>The app stores a random identifier (token) on your device that links the questions you send to that device. It is not linked to your name, phone number or email, and it is sent with your question to Supabase so the app can work.</li>
+  <li>If you write a question and press “Send question”, what is sent is: the question text (up to 1,200 characters), the topic if you pick one from the list, the app language (Arabic or English), and your device's random token.</li>
+  <li>Nothing else is sent: no name, no email, no phone number, no location, no contacts, no advertising identifier.</li>
+  <li>The question goes to a database hosted at Supabase, a service provider that runs the database on the developer's behalf. The connection is encrypted (HTTPS).</li>
+  <li>The random token is not stored as it is: the server keeps only a hashed fingerprint of it (SHA-256). That fingerprint is what links your questions together so you can find your answers on the same device, and it cannot be turned back into the token.</li>
+  <li>The time of sending is stored with the question, so new questions can be told apart from old ones.</li>
+  <li>There is no analytics or tracking on questions, and they are not sold or shared with anyone for commercial purposes.</li>
 </ol>
-<h2>Note</h2><p>Content is for ages 18+. There is an age confirmation screen before entering. The app is not a substitute for medical advice.</p>
-<h2>4. No ads, no tracking</h2>
+
+<h2>4. Who can read your question and how long it is kept</h2>
+<ol>
+  <li>Only the developer reads questions, through an admin tool running on his own computer with a secret key. The key inside the app is locked down: it cannot read the questions table, so other users cannot see your question.</li>
+  <li>There is no automatic deletion at the moment: a question stays stored until you delete it or ask for it to be deleted (section 7).</li>
+  <li>If you press “Report” on a published answer, the question id and the fingerprint of your device token are sent and stored as a report so it can be reviewed.</li>
+</ol>
+
+<h2>5. Published answers</h2>
+<p>The developer may publish a question in the public Q&amp;A after answering it. When that happens, the question text and the answer become visible to anyone using the app, with no details that identify you. Anything not published is visible only to the developer.</p>
+
+<h2>6. No ads, no tracking</h2>
 <p>No advertising, no data selling, no analytics or tracking tools, and no sharing of data with third parties for commercial purposes.</p>
 
-<h2>5. Deleting your data</h2>
-<p>You can delete everything at any time: clear the app's storage in your phone settings, or uninstall the app. That removes it permanently and it cannot be restored.</p><p><b>Deleting your question:</b> if you want your question deleted, email a.3adel883@gmail.com, from the address you sent it with or any address, and we will delete it.</p>
+<h2>7. What you can delete and how</h2>
+<ol>
+  <li><b>On your device:</b> if you clear the site's data in your browser settings, or remove the app from your home screen, your saved cards, language and random token are removed from your device permanently and cannot be restored.</li>
+  <li><b>Important:</b> clearing browser data or removing the app does <b>not</b> delete questions you have already sent, because they are stored on the server, not on your device.</li>
+  <li><b>Delete your question in the app:</b> open “My answers” and press “Delete my question”. It is removed from your list and from the app immediately, and it will not appear again or show up in the published Q&amp;A.</li>
+  <li><b>Permanent deletion from the server:</b> to have a question removed from the database entirely, email <a href="mailto:a.3adel883@gmail.com">a.3adel883@gmail.com</a> with roughly the question text or when you sent it, and it is deleted.</li>
+</ol>
 
-<h2>6. Children</h2>
+<h2>Hosting</h2>
+<p>This page and the app are hosted on GitHub Pages, and the question database is on Supabase. Both are service providers running the service on the developer's behalf, and like any host they see the technical requests that reach them (such as IP address and request time) in their logs, under their own policies. The app itself does not collect your IP address or send it anywhere.</p>
+
+<h2>Note</h2>
+<p>Content is for ages 18+. There is an age confirmation screen before entering. The app is not a substitute for medical advice. The app works offline after the first load, except for the question box and answers (those need a connection).</p>
+
+<h2>8. Children</h2>
 <p>The app is not directed at children. Its content is for ages 18+.</p>
 
-<h2>7. Changes</h2>
+<h2>9. Changes</h2>
 <p>If this policy changes, the date at the top of this page is updated.</p>
 </div>
 
